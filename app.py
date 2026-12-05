@@ -590,8 +590,7 @@ def main():
     st.set_page_config(page_title="Validador de catálogo Shopify", page_icon="🛒", layout="wide")
     st.markdown(ESTILO, unsafe_allow_html=True)
     st.markdown('<div class="encabezado"><h1>🛒 Validador de catálogo para Shopify</h1>'
-                '<p>Revisa la plantilla de carga masiva antes de subirla: encuentra errores, corrige lo seguro '
-                'y entrega el archivo listo con su reporte.</p></div>', unsafe_allow_html=True)
+                '<p>Evita errores al importar tu catálogo: valida tu plantilla, limpia lo que se puede corregir y descarga el archivo listo.</p></div>', unsafe_allow_html=True)
 
     with st.sidebar:
         st.header("📁 Archivo a revisar")
